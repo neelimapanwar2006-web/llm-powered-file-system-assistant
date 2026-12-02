@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated output: include assignment summaries
+output/*
+!output/.gitkeep
+!output/candidate_summary.txt
+!output/resume_06_summary.txt

@@ -1,0 +1,15 @@
+Candidates with both Python and Machine Learning skills:
+
+1. Mira Shah
+   - Position: Machine Learning Engineer
+   - Experience: 4 years
+   - Skills: Python, scikit-learn, NLP, Machine Learning, AWS
+   - Summary: Developed classification models and NLP text-processing workflows.
+   - Email: mira.shah@example.test
+
+2. Rohan Das
+   - Position: Data Scientist
+   - Experience: 4 years
+   - Skills: Python, Machine Learning, NLP, pandas, AWS
+   - Summary: Performed feature engineering, model validation, and experiment tracking.
+   - Email: rohan.das@example.test

@@ -1,0 +1,19 @@
+Candidate Name: Diya Kapoor
+Position: AI Application Developer
+Experience: 3 years
+
+Skills:
+- Python
+- Generative AI
+- LangChain
+- RAG
+- SQL
+
+Summary:
+Integrated LLM APIs with internal knowledge sources and built document search.
+
+Education:
+Bachelor of Technology (fictional sample)
+
+Contact:
+diya.kapoor@example.test

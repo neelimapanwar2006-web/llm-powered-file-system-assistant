@@ -1,0 +1,7 @@
+Aarav Mehta
+Data Analyst
+Experience: 6 years
+Skills: Python, SQL, Power BI, Tableau, Azure
+Summary: Built reporting pipelines, dashboards, and customer segmentation analyses.
+Education: Bachelor of Technology (fictional sample)
+Email: aarav.mehta@example.test

@@ -1,0 +1,7 @@
+Mira Shah
+Machine Learning Engineer
+Experience: 4 years
+Skills: Python, scikit-learn, NLP, Machine Learning, AWS
+Summary: Developed classification models and NLP text-processing workflows.
+Education: Bachelor of Technology (fictional sample)
+Email: mira.shah@example.test

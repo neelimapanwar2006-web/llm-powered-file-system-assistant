@@ -1,0 +1,7 @@
+Kabir Rao
+Generative AI Developer
+Experience: 3 years
+Skills: Python, LangChain, RAG, OpenAI, FAISS
+Summary: Created retrieval-augmented question-answering prototypes and evaluation scripts.
+Education: Bachelor of Technology (fictional sample)
+Email: kabir.rao@example.test
